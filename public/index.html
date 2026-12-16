@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Survey Scorecard</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>Survey Scorecard</h1>
+    <a class="active" href="/">Responses</a>
+    <a href="/scorecard.html">Scorecard</a>
+  </header>
+  <main>
+    <h2>Add a response</h2>
+    <form id="addForm">
+      <label>Unit <select id="addUnit" required></select></label>
+      <label>Survey date <input id="addDate" type="date" required></label>
+      <label>Q1 <input id="q1" type="number" min="1" max="5"></label>
+      <label>Q2 <input id="q2" type="number" min="1" max="5"></label>
+      <label>Q3 <input id="q3" type="number" min="1" max="5"></label>
+      <label>Q4 <input id="q4" type="number" min="1" max="5"></label>
+      <label>Q5 <input id="q5" type="number" min="1" max="5"></label>
+      <button type="submit">Add</button>
+    </form>
+
+    <div class="toolbar">
+      <label>Unit
+        <select id="unitFilter"><option value="">All units</option></select>
+      </label>
+      <span id="count" class="muted"></span>
+    </div>
+    <table>
+      <thead>
+        <tr><th>ID</th><th>Unit</th><th>Survey date</th><th>Q1</th><th>Q2</th><th>Q3</th><th>Q4</th><th>Q5</th></tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
